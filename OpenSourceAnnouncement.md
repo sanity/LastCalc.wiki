@@ -1,3 +1,5 @@
+### March 10th, 2012
+
 I have released the source code to LastCalc, to accelerate development, spread the workload, and hopefully foster a vibrant volunteer community around the project.
 
 LastCalc has come a long way since my first experiments in November of last year.  It already supports many of the features of Google Calculator (unit and currency conversions etc), combined with a powerful pure functional programming language with a novel heuristic approach to parsing and interpretation, that borrows from declarative programming languages like Prolog.
@@ -14,4 +16,4 @@ If you are interested in helping please join our mailing list and announce yours
 
   https://groups.google.com/forum/?hl=en#!forum/lastcalc
 
-Ian.
+- Ian Clarke

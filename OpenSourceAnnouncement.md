@@ -14,7 +14,7 @@ LastCalc's codebase is currently under-documented (I only recently decided to op
 
   https://github.com/sanity/LastCalc/wiki/GettingStarted
 
-If you are interested in helping please join our mailing list and announce yourself!
+If you are interested in helping please join our mailing list and announce yourself, then fork the git repository and start hacking.  I'll endeavor to incorporate any and all improvements into the actual live site as quickly as I can.
 
   https://groups.google.com/forum/?hl=en#!forum/lastcalc
 

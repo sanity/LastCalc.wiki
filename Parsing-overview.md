@@ -1,5 +1,7 @@
 The goal of LastCalc's parsing system is to transform a set of tokens into a more desirable set, where more desirable typically means a shorter list of tokens, ideally a single token.
 
+These lists of tokens are stored in a TokenList (see [TokenList.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/TokenList.java)).  This is similar to a Java List, except that they cannot be modified (ie. they are immutable), and they have various useful methods to create new TokenLists based on existing ones (eg. by appending or replacing tokens).
+
 For example, we might want to transform "3+5", which is three tokens, a number 3, a string "+", and a number 5, into a single token - the number 8.
 
 We do this by trying to apply "parsers" to the list of tokens.  For example, there is a class called [MathBiOp.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/math/MathBiOp.java) that is responsible for applying simple mathematical operators like '+'.  When you call its parse() method, it will try to find sometime like "3+5" and will replace it with "8" - resulting in a shorter token list.  If it can't find anything it can parse, it will fail.  See [[Parsers]] for more information on how you can create your own parser.

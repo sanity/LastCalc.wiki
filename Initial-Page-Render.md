@@ -4,4 +4,4 @@ We verify that they are using a supported browser (redirecting them to an approp
 
 If they are visiting a specific worksheet, we need to retrieve it and render it.  A worksheet (see [Worksheet.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/db/Worksheet.java)) is mainly a list of [Lines](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/db/Line.java), each of which consists of a question and an answer.
 
-MainPageServlet uses the excellent [JSoup](http://jsoup.org/) library to programmatically piece together the HTML page, including the Lines (if any), and the help section.
+MainPageServlet uses the excellent [JSoup](http://jsoup.org/) library to programmatically piece together the HTML page, including the Lines (if any), and the [[Help Panel]].

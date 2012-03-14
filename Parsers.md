@@ -3,7 +3,7 @@ If you want to teach LastCalc how to parse something new, you need to subclass [
 We'll use [BoolParser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/bool/BoolParser.java) as an example.  Its task is to take a string that represents a boolean value, and turn it into a Java Boolean object.
 
 ## Templates
-The first thing to do is implement Parser's getTemplate() method.  A template's job is to specify the type of token sequences that this parser will work on.  BoolParser has a very simple template which consists of an array list of the four strings that might be boolean values, "true", "yes", "false", "no".
+The first thing to do is implement Parser's getTemplate() method.  A template's job is to specify the type of token sequences that this parser will work on.  This parser will only be attempted with TokenLists that match the template.  This makes things more efficient because it means LastCalc doesn't try every Parser on every TokenList.  BoolParser has a very simple template which consists of an array list of the four strings that might be boolean values, "true", "yes", "false", "no".
 
 Templates can consist of multiple elements, so for example:
 

@@ -2,6 +2,7 @@ I'll structure the description of LastCalc's architecture by going through a typ
 
 1. [[Initial Page Render]] - What happens when the user visits the lastcalc website
 1. [[Help Panel]] - Creates the tutorial to the right of the page
+1. [[Tokenizer]] - Turning a string into a set of tokens
 1. Parsing
     1. [[Parsing Overview]] - The basic principles behind LastCalc's parsing mechanism
     1. [[Sequential Parser]] - The nice-and-simple high level interface to LastCalc's parser

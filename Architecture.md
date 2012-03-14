@@ -2,3 +2,4 @@ I'll structure the description of LastCalc's architecture by going through a typ
 
 1. [[Initial-Page-Render]]
 1. [[Help-Panel]]
+1. [[Sequential Parser]]

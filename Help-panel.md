@@ -1,0 +1,1 @@
+When you first visit LastCalc you'll see the Help Panel on the right of the page.

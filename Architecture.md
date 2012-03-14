@@ -3,7 +3,7 @@ I'll structure the description of LastCalc's architecture by going through a typ
 1. [[Initial Page Render]] - What happens when the user visits the lastcalc website
 1. [[Help Panel]] - Creates the tutorial to the right of the page
 1. Parsing
-    1. [[Sequential Parser]] - The nice-and-simple high level interface to LastCalc's parser
     1. [[Parsing Overview]] - The basic principles behind LastCalc's parsing mechanism
+    1. [[Sequential Parser]] - The nice-and-simple high level interface to LastCalc's parser
     1. [[Parsers]] - So what exactly figures out that 2+2=4?
     1. [[Parser Pickers]] - Efficiently finding the appropriate parser for a given list of tokens

@@ -7,3 +7,4 @@ I'll structure the description of LastCalc's architecture by going through a typ
     1. [[Sequential Parser]] - The nice-and-simple high level interface to LastCalc's parser
     1. [[Parsers]] - So what exactly figures out that 2+2=4?
     1. [[Parser Pickers]] - Efficiently finding the appropriate parser for a given list of tokens
+    1. [[Backtracking Parse Engine]] - The heart of LastCalc

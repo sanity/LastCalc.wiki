@@ -1,4 +1,4 @@
-I'll structure the description of LastCalc's architecture by going through a typical user interaction with LastCalc, and describe the parts of the code involved at each stage.
+I'll structure the description of LastCalc's architecture by going through a typical user interaction with LastCalc, and describe the parts of the code involved at each stage.  This documentation assumes familiarity with Java.
 
 1. [[Initial Page Render]] - What happens when the user visits the lastcalc website
 1. [[Help Panel]] - Creates the tutorial to the right of the page

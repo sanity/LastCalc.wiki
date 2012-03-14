@@ -1,0 +1,33 @@
+If you want to teach LastCalc how to parse something new, you need to subclass [Parser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/Parser.java).
+
+We'll use [BoolParser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/bool/BoolParser.java) as an example.  Its task is to take a string that represents a boolean value, and turn it into a Java Boolean object.
+
+The first thing to do is implement Parser's getTemplate() method.  A template's job is to specify the type of token sequences that this parser will work on.  BoolParser has a very simple template which consists of an array list of the four strings that might be boolean values, "true", "yes", "false", "no".
+
+Templates can consist of multiple elements, so for example:
+
+```java
+template = TokenList.createD("one", "two");
+```
+
+This template would only match a TokenList that contained the sequence "one", "two", in that order.  We could also allow it to use numbers:
+
+```java
+template = TokenList.createD(Lists.newArrayList("one", "un"), Lists.newArrayList("two", "deux"));
+```
+
+This would accept "one" or "two", and you could use either English or French - so the token list "one", "deux" would match this template.
+
+You can also use Java Classes to indicate the Type of a value, rather than a string, so you could have:
+
+```java
+template = TokenList.createD(Lists.newArrayList("one", "un"), Number.class);
+```
+
+This would match any TokenList that contained "one" or "un", followed by a [Number](http://jscience.org/api/org/jscience/mathematics/number/Number.html) object.  As you might expect, you can also have something like:
+
+```java
+template = TokenList.createD(Lists.newArrayList("one", "un"), Lists.newArrayList(Number.class, String.class));
+```
+
+Here the second token could either be a Number or a String.  You could also use Object.class which would match anything.

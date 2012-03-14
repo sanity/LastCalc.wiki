@@ -1,0 +1,3 @@
+LastCalc's parser expects a list of "tokens" as input.  A token is a Java object, initially they will either be Strings, or some kind of number (typically a [LargeInteger](http://jscience.org/api/org/jscience/mathematics/number/LargeInteger.html) or a [Rational](http://jscience.org/api/org/jscience/mathematics/number/Rational.html) - floating point numbers are converted to rationals).
+
+Responsibility for doing this falls to [Tokenizer.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/Tokenizer.java).

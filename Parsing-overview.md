@@ -1,4 +1,4 @@
-The goal of LastCalc's parsing system is to transform a set of tokens into a more desirable set, where more desirable typically means a shorter list of tokens, ideally a single token that isn't a string.
+The goal of LastCalc's parsing system is to transform a list of tokens into a more desirable list, where more desirable typically means fewer tokens, ideally a single token that isn't a string.  This is the "answer".
 
 These lists of tokens are stored in a TokenList (see [TokenList.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/TokenList.java)).  This is similar to a Java List, except that they cannot be modified (ie. they are immutable), and they have various useful methods to create new TokenLists based on existing ones (eg. by appending or replacing tokens).
 

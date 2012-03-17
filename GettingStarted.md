@@ -1,4 +1,10 @@
-(To be fleshed out)
+## What do you need?
+
+### Knowledge
+
+You'll need to be a reasonably proficient Java programmer.
+
+### Tools
 
 These instructions assume you've got the following:
 

@@ -12,3 +12,5 @@ Clone the source code:
 Import the resulting folder into Eclipse.
 
 Hopefully it will now be recognized as a Google App Engine project and you should be good from there.
+
+**Next:** Read about LastCalc's [[Architecture]]

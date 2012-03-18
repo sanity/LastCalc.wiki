@@ -1,4 +1,4 @@
-The [Backtracking Parse Engine] must repeatedly find [[Parsers]] that can successfully parse a token list.  In the early days of LastCalc it would basically try every single parser, but obviously this is very inefficient.
+The [[Backtracking Parse Engine]] must repeatedly find [[Parsers]] that can successfully parse a token list.  In the early days of LastCalc it would basically try every single parser, but obviously this is very inefficient.
 
 These days we use a [Keyword Parser Picker](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/engines/KeywordParserPickerFactory.java).  It relies on the templates defined by each parser (and returned by the parser's getTemplate() method), and identifies specific keywords that must be present in the token list for this parser to apply.
 

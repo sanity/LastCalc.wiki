@@ -1,4 +1,4 @@
-If you want to teach LastCalc how to parse something new, you need to subclass [Parser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/Parser.java).
+If you want to teach LastCalc how to parse something new, you need to subclass [Parser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/Parser.java), and then ensure it is added to the list of available parsers in [Parser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/Parser.java)'s getAll() method.
 
 We'll use [BoolParser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/bool/BoolParser.java) as an example.  Its task is to take a string that represents a boolean value, and turn it into a Java Boolean object.
 

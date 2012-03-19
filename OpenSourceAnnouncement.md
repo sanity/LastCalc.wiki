@@ -18,4 +18,4 @@ If you are interested in helping please join our mailing list and announce yours
 
   https://groups.google.com/forum/?hl=en#!forum/lastcalc
 
-- Ian Clarke
+Ian Clarke.

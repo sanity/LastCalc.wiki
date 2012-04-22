@@ -19,7 +19,7 @@ Clone the source code:
 
 Import the resulting folder into Eclipse.
 
-Hopefully it will now be recognized as a Google App Engine project and you should be good from there.
+Hopefully it will now be recognized as a Google App Engine project and you should be good from there.  If you have problems please [let us know](https://groups.google.com/forum/?fromgroups#!forum/lastcalc).
 
 ## Next
 

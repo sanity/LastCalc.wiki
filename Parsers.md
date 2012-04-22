@@ -45,7 +45,7 @@ public ParseResult parse(final TokenList tokens, final int templatePos) {
 
 The parse method is called with the input TokenList, and the index within this list where the first element of the template matched.  So, for example, with the template TokenList.createD("one", "two"), parse() might be called with tokens = ["dog", "one", "two", "cat"] and templatePos=1.
 
-The parse method returns a ParseResult, which either indicates success, and contains the transformed token list (```ParseResult.success(newTokenList)```), or failure (```ParseResult.fail()```).  Various methods on TokenList are useful here for constructing the transformed TokenList.
+The parse method returns a ParseResult, which either indicates success, and contains the transformed token list (```ParseResult.success(newTokenList)```), or failure (```ParseResult.fail()```).  Various methods on TokenList are useful here for constructing the transformed TokenList, in particular [TokenList.replaceWithTokens()](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/TokenList.java#L56).
 
 See [StringAppender](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/strings/StringAppender.java) for a simple example of a Parser implementation.
 

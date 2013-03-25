@@ -14,7 +14,7 @@ These instructions assume you've got the following:
 
 Clone the source code:
 
-    $ git clone git@github.com:sanity/LastCalc.git
+    $ git clone https://github.com/sanity/LastCalc.git
 
 Then launch the development server through Maven (it may take a while to download the various dependencies):
 

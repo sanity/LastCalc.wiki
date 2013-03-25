@@ -4,7 +4,7 @@ These lists of tokens are stored in a TokenList (see [TokenList.java](https://gi
 
 For example, we might want to transform "3+5", which is three tokens, a number 3, a string "+", and a number 5, into a single token - the number 8.
 
-We do this by trying to apply "parsers" to the list of tokens.  For example, there is a class called [MathBiOp.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/math/MathBiOp.java) that is responsible for applying simple mathematical operators like '+'.  When you call its parse() method, it will try to find sometime like "3+5" and will replace it with "8" - resulting in a shorter token list.  If it can't find anything it can parse, it will fail.  See [[Parsers]] for more information on how you can create your own parser.
+We do this by trying to apply "parsers" to the list of tokens.  For example, there is a class called [MathBiOp.java](https://github.com/sanity/LastCalc/blob/master/src/main/java/com/lastcalc/parsers/math/MathBiOp.java) that is responsible for applying simple mathematical operators like '+'.  When you call its parse() method, it will try to find sometime like "3+5" and will replace it with "8" - resulting in a shorter token list.  If it can't find anything it can parse, it will fail.  See [[Parsers]] for more information on how you can create your own parser.
 
 The trick is that we need to be smart about how we find a parser that we can successfully use to parse the tokens in any given list, because trying all of them would be very inefficient.  See [[Parser Pickers]] for more information on how we do this.
 
@@ -12,8 +12,8 @@ The other thing to consider is that sometimes we can successfully apply a parser
 
     15 pounds in euros
 
-Initially [UnitParser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/amounts/UnitParser.java), which is responsible for identifying "units" (like "kilograms" or "miles"), might transform "pounds" into a [Unit](http://jscience.org/api/javax/measure/unit/Unit.html) object that represents the weight measurement of "pounds".
+Initially [UnitParser.java](https://github.com/sanity/LastCalc/blob/master/src/main/java/com/lastcalc/parsers/amounts/UnitParser.java), which is responsible for identifying "units" (like "kilograms" or "miles"), might transform "pounds" into a [Unit](http://jscience.org/api/javax/measure/unit/Unit.html) object that represents the weight measurement of "pounds".
 
-But then when [AmountConverterParser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/parsers/amounts/AmountConverterParser.java) tries to convert this weight to a currency, it fails because you can't.
+But then when [AmountConverterParser.java](https://github.com/sanity/LastCalc/blob/master/src/main/java/com/lastcalc/parsers/amounts/AmountConverterParser.java) tries to convert this weight to a currency, it fails because you can't.
 
 We solve this through a process known as [backtracking](http://en.wikipedia.org/wiki/Backtracking), see [[Backtracking Parse Engine]] for a detailed explanation of this.

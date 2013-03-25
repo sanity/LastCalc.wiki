@@ -4,7 +4,7 @@
 
 You'll need to be a reasonably proficient Java programmer.
 
-### Tools
+### Prerequisites
 
 These instructions assume you've got the following:
 

@@ -10,7 +10,7 @@ These instructions assume you've got the following:
 
 * Then [Git](http://git-scm.com/) source control system
 * The [Java](http://www.oracle.com/technetwork/java/javase/downloads/jdk-7u3-download-1501626.html) development kit version 6 or later (current is version 7)
-* [Apache Maven](http://maven.apache.org/)
+* [Apache Maven 3](http://maven.apache.org/)
 
 Clone the source code:
 

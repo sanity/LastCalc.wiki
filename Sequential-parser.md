@@ -1,4 +1,4 @@
-LastCalc's parser is very sophisticated and has many components, but fortunately [SequentialParser.java](https://github.com/sanity/LastCalc/blob/master/src/com/lastcalc/SequentialParser.java) provides a very friendly high-level interface to it, which is used at various points through LastCalc's user-facing code.
+LastCalc's parser is very sophisticated and has many components, but fortunately [SequentialParser.java](https://github.com/sanity/LastCalc/blob/master/src/main/java/com/lastcalc/SequentialParser.java) provides a very friendly high-level interface to it, which is used at various points through LastCalc's user-facing code.
 
 Here is a simple usage example:
 

@@ -2,7 +2,7 @@
 
 ### Knowledge
 
-You'll need to be a reasonably proficient Java programmer.
+You'll need to be a reasonably proficient Java programmer.  Knowledge of Google App Engine is an advantage, but not required.
 
 ### Prerequisites
 

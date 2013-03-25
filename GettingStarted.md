@@ -16,7 +16,7 @@ Clone the source code:
 
     $ git clone https://github.com/sanity/LastCalc.git
 
-Then launch the development server through Maven (it may take a while to download the various dependencies):
+Then launch the development server through Maven (it may take several minutes to download the various dependencies the first time you do this):
 
     $ cd LastCalc
     $ mvn appengine:devserver

@@ -1,5 +1,7 @@
 Welcome to the developer documentation for [LastCalc](http://lastcalc.com/).
 
+Build status: [![Build Status](https://travis-ci.org/sanity/LastCalc.png?branch=master)](https://travis-ci.org/sanity/LastCalc)
+
 * [[GettingStarted]] - Setting up your environment for LastCalc development
 * [[Architecture]] - A tour of the LastCalc source code
 

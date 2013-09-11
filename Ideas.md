@@ -8,3 +8,25 @@ public interface Bindable<Against extends Bindable> {
     public Map<Variable, Against> bind(Against against);
 }
 ```
+
+Anything that is bindable might be substituted by a variable.
+
+A+B = B+A
+C*(A+B) = C*A + C*B
+
+Still need parsed entities, representing an unambiguous typed hypothesis as to
+what a set of tokens means, upon which we can do pattern binding.  This is like
+LastCalc's "bytecode".
+
+Borrow Java's typesystem and reflection or concoct our own?
+
+Use Java's but also build on top of it with maps and lists - but how do we treat
+these as strongly typed objects, and to what extent do we need to?
+
+What about "go"'s typesystem?  Types conform to interfaces automatically based
+on what methods they support.
+
+Problem: {}'s can't both be objects, and a collection if strongly typed.  BUT,
+they exist in the pre-parsed phase, their exact nature could be determined after
+parsing.
+

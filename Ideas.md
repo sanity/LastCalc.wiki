@@ -30,3 +30,9 @@ Problem: {}'s can't both be objects, and a collection if strongly typed.  BUT,
 they exist in the pre-parsed phase, their exact nature could be determined after
 parsing.
 
+usecase:
+
+(A+B)*C = A*C+B*C
+Both sides reduced to bindable patterns based on mathbiop parsers
+
+Real purpose is hierarchy and bindable, not strongly typed! map and list can be that.

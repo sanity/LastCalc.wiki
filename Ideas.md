@@ -36,3 +36,8 @@ usecase:
 Both sides reduced to bindable patterns based on mathbiop parsers
 
 Real purpose is hierarchy and bindable, not strongly typed! map and list can be that.
+
+Scoring
+-------
+
+Tokens get scores (Scorer<Amount> takes care of classes we dont write).  Functions are justified by average score several steps afterwards relative to score before transform, aka lookahead.

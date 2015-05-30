@@ -7,3 +7,5 @@ Build status: [![Build Status](https://travis-ci.org/sanity/LastCalc.png?branch=
 * [[Ideas]] - Some ideas for the future
 
 Questions?  Ideas? Want to help?  Join [our mailing list](https://groups.google.com/forum/?fromgroups#!forum/lastcalc).
+
+LastCalc is also available as a Maven/Gradle dependency via JitPack, please see [here](https://jitpack.io/#sanity/LastCalc) for details of how to add LastCalc as a dependency to your project.

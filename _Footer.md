@@ -1,0 +1,1 @@
+Internal documentation for [LastCalc.com](http://lastcalc.com/)

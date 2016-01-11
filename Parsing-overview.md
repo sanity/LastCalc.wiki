@@ -17,3 +17,11 @@ Initially [UnitParser.java](https://github.com/sanity/LastCalc/blob/master/src/m
 But then when [AmountConverterParser.java](https://github.com/sanity/LastCalc/blob/master/src/main/java/com/lastcalc/parsers/amounts/AmountConverterParser.java) tries to convert this weight to a currency, it fails because you can't.
 
 We solve this through a process known as [backtracking](http://en.wikipedia.org/wiki/Backtracking), see [[Backtracking Parse Engine]] for a detailed explanation of this.
+
+### Future
+
+Currently, the parsing mechanism also handles actual math, so "1+1" eventually parses to "2".
+
+A better approach would be for 1+1 to parse to Java objects that represent the expression "1+1", and only then does it execute the addition.
+
+One reason this would be better is that it would then be easier to handle equations (an expression, an equality/inequality, and another expression) - which would bring LastCalc closer to the functionality of a Wolfram Alpha.

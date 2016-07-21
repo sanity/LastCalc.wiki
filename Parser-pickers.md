@@ -6,7 +6,7 @@ For example, if the token list contains the string "+", then the Keyword Parser 
 
 It does need to be smart enough to deal with more complicated templates which contain multiple keyword possibilities, and it handles these as you might hope it would.
 
-This approach to finding parsers means that LastCalc should be able to scale to tens or hundreds of thousands of parsers quite efficiently (RAM permitting).  It's main weakness is that a Parser who'se template consists only of Classes, without any keywords, must be tried every time (although they are attempted last).
+This approach to finding parsers means that LastCalc should be able to scale to tens or hundreds of thousands of parsers quite efficiently (RAM permitting).  Its main weakness is that a Parser who'se template consists only of Classes, without any keywords, must be tried every time (although they are attempted last).
 
 ### Not trying the same parser twice on the same token list
 
